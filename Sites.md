@@ -1,1 +1,1 @@
-<a href="https://thestocks.im/" target="_blank">The Stocks</a>
+[The Stocks](https://thestocks.im/)
