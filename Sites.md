@@ -1,1 +1,1 @@
-[The Stocks]https://thestocks.im/
+[The Stocks](https://thestocks.im/)
